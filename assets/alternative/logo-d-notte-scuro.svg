@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 380" id="rogueplanet-notte">
+  <title>Rogue Planet - notte</title>
+  <defs>
+    <pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <rect width="12" height="12" fill="#000"/>
+      <rect width="5" height="12" fill="#fff"/>
+    </pattern>
+    <clipPath id="planet"><circle cx="260" cy="150" r="105"/></clipPath>
+    <!-- Only a thin rim is lit: the planet has no sun -->
+    <mask id="rim">
+      <rect width="520" height="380" fill="white"/>
+      <circle cx="282" cy="168" r="100" fill="black"/>
+    </mask>
+  </defs>
+
+  <rect width="520" height="380" rx="28" fill="#000"/>
+
+  <!-- Stars -->
+  <g fill="#fff">
+    <path d="M70 60 l5 15 15 5 -15 5 -5 15 -5 -15 -15 -5 15 -5z"/>
+    <path d="M450 90 l3.5 10 10 3.5 -10 3.5 -3.5 10 -3.5 -10 -10 -3.5 10 -3.5z"/>
+    <circle cx="140" cy="230" r="4"/>
+    <circle cx="420" cy="230" r="4"/>
+    <circle cx="390" cy="40" r="3"/>
+    <circle cx="40" cy="170" r="3"/>
+  </g>
+
+  <!-- Planet: dark body, hatched rim on the upper left -->
+  <g clip-path="url(#planet)">
+    <rect x="150" y="40" width="220" height="220" fill="url(#hatch)" mask="url(#rim)"/>
+  </g>
+  <circle cx="260" cy="150" r="105" fill="none" stroke="#fff" stroke-width="8"/>
+
+  <text x="260" y="340" text-anchor="middle"
+        font-family="'Arial Black', 'Helvetica Neue', Arial, sans-serif"
+        font-weight="900" font-size="52" letter-spacing="1" fill="#fff">ROGUE PLANET</text>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 380" id="rogueplanet-orbita">
+  <title>Rogue Planet - orbita spezzata</title>
+  <defs>
+    <pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="12" height="12" fill="#000"/>
+      <rect width="6" height="12" fill="#fff"/>
+    </pattern>
+    <clipPath id="planet"><circle cx="385" cy="110" r="62"/></clipPath>
+    <mask id="shadow">
+      <rect width="520" height="380" fill="white"/>
+      <circle cx="360" cy="90" r="66" fill="black"/>
+    </mask>
+  </defs>
+
+  <rect width="380" height="" rx="28" fill="#000"/>
+
+  <!-- Distant star the planet escaped from -->
+  <g transform="translate(140 175)" fill="#fff" stroke="#fff" stroke-width="7" stroke-linecap="round">
+    <circle r="22"/>
+    <line x1="0" y1="-34" x2="0" y2="-46"/>
+    <line x1="0" y1="34" x2="0" y2="46"/>
+    <line x1="-34" y1="0" x2="-46" y2="0"/>
+    <line x1="34" y1="0" x2="46" y2="0"/>
+    <line x1="24" y1="24" x2="32" y2="32"/>
+    <line x1="-24" y1="24" x2="-32" y2="32"/>
+    <line x1="24" y1="-24" x2="32" y2="-32"/>
+    <line x1="-24" y1="-24" x2="-32" y2="-32"/>
+  </g>
+
+  <!-- Broken orbit: open on the upper right, where the planet left -->
+  <path d="M232 128 A110 110 0 1 0 247 200" fill="none" stroke="#fff" stroke-width="7"
+        stroke-dasharray="16 12" stroke-linecap="round"/>
+
+  <!-- Escape trajectory -->
+  <path d="M250 175 Q285 130 330 120" fill="none" stroke="#fff" stroke-width="7"
+        stroke-dasharray="16 12" stroke-linecap="round"/>
+
+  <!-- Planet -->
+  <circle cx="385" cy="110" r="62" fill="#000"/>
+  <g clip-path="url(#planet)">
+    <rect x="310" y="40" width="150" height="150" fill="url(#hatch)" mask="url(#shadow)"/>
+  </g>
+  <circle cx="385" cy="110" r="62" fill="none" stroke="#fff" stroke-width="9"/>
+
+  <!-- Stars -->
+  <g fill="#fff">
+    <path d="M470 220 l4 12 12 4 -12 4 -4 12 -4 -12 -12 -4 12 -4z"/>
+    <circle cx="60" cy="50" r="4"/>
+    <circle cx="300" cy="40" r="4"/>
+    <circle cx="420" cy="260" r="3.5"/>
+  </g>
+
+  <text x="260" y="345" text-anchor="middle"
+        font-family="'Arial Black', 'Helvetica Neue', Arial, sans-serif"
+        font-weight="900" font-size="52" letter-spacing="1" fill="#fff">ROGUE PLANET</text>
+</svg>
