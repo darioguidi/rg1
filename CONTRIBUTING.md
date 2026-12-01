@@ -1,4 +1,4 @@
-# Contribuire a rg1
+# Contribuire a rp1
 
 1. Apri (o scegli) un issue che descrive lo sviluppo.
 2. Crea un branch da `main`: `feature/<n-issue>-descrizione` o `fix/<n-issue>-descrizione`.
