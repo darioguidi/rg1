@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" id="rogueplanet-badge">
-  <title>Rogue Planet - badge RG1</title>
+  <title>Rogue Planet - badge RP1</title>
   <defs>
     <pattern id="hatch" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
       <rect width="14" height="14" fill="#fff"/>
@@ -36,5 +36,5 @@
 
   <text x="200" y="158" text-anchor="middle"
         font-family="'Arial Black', 'Helvetica Neue', Arial, sans-serif"
-        font-weight="900" font-size="92" fill="#000">RG1</text>
+        font-weight="900" font-size="92" fill="#000">RP1</text>
 </svg>
